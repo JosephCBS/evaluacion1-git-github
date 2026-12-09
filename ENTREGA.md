@@ -1,6 +1,6 @@
 # Entrega · Evaluación 1 · Git y GitHub
 
-- Nombre completo:
+- Nombre completo: Joseph Cano
 - Ficha: 3349882
 - Usuario de GitHub: JosephCBS
 - URL del repositorio: https://github.com/JosephCBS/evaluacion1-git-github
